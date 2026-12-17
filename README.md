@@ -4,15 +4,15 @@ As **Jornadas Palm** são projetos de demonstração que exploram como usar a bi
 
 ## Jornadas disponíveis
 
-### 🎟️ Catraca · Flutter e React Native
+### 🎟️ [**Catraca**](./catraca/) · Flutter e React Native
 
 Ao apresentar a palma da mão ao leitor, a pessoa vê na tela se o acesso foi liberado ou negado. A demonstração simula a passagem sem acionar uma catraca física.
 
-### 🚗 Estacionamento · Flutter e React Native
+### 🚗 [**Estacionamento**](./estacionamento/) · Flutter e React Native
 
 No cadastro, o motorista vincula a placa do veículo à sua identificação palmar. Na próxima leitura, ele confere a placa e confirma o acesso na tela do terminal.
 
-### 🏥 Atendimento no SUS · Flutter
+### 🏥 [**Atendimento no SUS**](./sus/) · Flutter
 
 A jornada simula a chegada do paciente a uma unidade de saúde. O exemplo apresenta o cadastro, a identificação pela palma da mão e o menu de serviços de atendimento.
 
